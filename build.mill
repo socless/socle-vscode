@@ -25,9 +25,9 @@ object V {
   val vsce      = "3.2.1"             // @vscode/vsce, packages the extension
   val publishVer =  "0.31.1-SNAPSHOT"
   /** The Socle release whose language server the vsix bundles. */
-  val socle     = "0.30.0"
+  val socle     = "0.31.0"
   /** sha256 of that release's `socle-lsp-<socle>.jar` (its SHA256SUMS). Bump with `socle`. */
-  val socleLspSha256 = "e0d085e18f1544b6dde188ef3f98afb821bb133823699e55f98d7c63cf16a109"
+  val socleLspSha256 = "dafccc967be15395273755f1b9d462d9e72c30c6dd90be138506be5287d5f5a1"
   val socleRepo = "socless/socle"
 }
 

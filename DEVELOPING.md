@@ -43,7 +43,7 @@ tab. Its workspace is a Socle checkout. Use a scratch clone at the pinned tag, n
 because the language server runs Mill there.
 
 ```bash
-git clone --branch v0.30.0 git@github.com:socless/socle.git /tmp/socle
+git clone --branch v0.31.0 git@github.com:socless/socle.git /tmp/socle
 ./mill stage
 SOCLE_ROOT=/tmp/socle e2e/run.sh out/stage.dest
 ```

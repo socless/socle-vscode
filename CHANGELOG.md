@@ -8,6 +8,9 @@ with Socle itself (see the [Socle changelog](https://github.com/socless/socle/bl
 
 ## [Unreleased]
 
+- The bundled server, from Socle 0.31.0: a project built with Mill 1.4 works again (the server read
+  Mill 1.4's paths as wrong ones and could not find the test classpath).
+
 ## [0.31.0] - 2026-11-14
 
 Bundles the language server of Socle 0.30.0.
